@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JobSync AI 求职管理工具改版 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="主导航">
+      <div class="brand-mark">JS</div>
+      <button class="nav-icon active" data-view="match" title="AI 匹配结果" aria-label="AI 匹配结果">
+        <span>AI</span>
+      </button>
+      <button class="nav-icon" data-view="board" title="投递看板" aria-label="投递看板">
+        <span>KB</span>
+      </button>
+      <button class="nav-icon" data-view="brief" title="项目说明" aria-label="项目说明">
+        <span>PRD</span>
+      </button>
+    </aside>
+
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">JobSync 改版 Demo</p>
+          <h1>AI 投递决策助手</h1>
+        </div>
+        <div class="top-actions">
+          <button class="ghost-btn">导出报告</button>
+          <button class="primary-btn">加入投递看板</button>
+        </div>
+      </header>
+
+      <section class="tabs" aria-label="页面切换">
+        <button class="tab active" data-view="match">AI 岗位匹配结果</button>
+        <button class="tab" data-view="board">实习/校招投递看板</button>
+        <button class="tab" data-view="brief">改版说明</button>
+      </section>
+
+      <section id="match" class="view active" aria-labelledby="match-title">
+        <div class="match-grid">
+          <section class="panel score-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">JD Match</p>
+                <h2 id="match-title">字节跳动 · AI 产品经理实习生</h2>
+              </div>
+              <span class="priority high">高优先级</span>
+            </div>
+
+            <div class="score-row">
+              <div class="score-ring" aria-label="匹配分数 78 分">
+                <span>78</span>
+                <small>/100</small>
+              </div>
+              <div class="decision">
+                <p class="decision-label">投递建议</p>
+                <h3>建议投递，但需先强化项目表达</h3>
+                <p>
+                  当前简历与岗位要求整体匹配较好，产品项目与 AI 工具使用经历可支撑投递；短板在于数据指标、用户调研和协作推进描述不足。
+                </p>
+              </div>
+            </div>
+
+            <div class="meta-grid">
+              <div>
+                <span>岗位方向</span>
+                <strong>AI 产品 / C 端工具</strong>
+              </div>
+              <div>
+                <span>投递动作</span>
+                <strong>修改简历后 24h 内投递</strong>
+              </div>
+              <div>
+                <span>风险等级</span>
+                <strong>中</strong>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head compact">
+              <h2>匹配优势</h2>
+              <span class="count">3</span>
+            </div>
+            <div class="insight-list">
+              <article class="insight positive">
+                <strong>AI 工具项目经历</strong>
+                <p>已有基于开源项目做产品拆解和 PRD 改版的经历，可对应岗位对 AI 产品理解的要求。</p>
+              </article>
+              <article class="insight positive">
+                <strong>用户场景贴近</strong>
+                <p>求职管理工具以真实个人场景为起点，能讲清楚用户痛点和产品取舍。</p>
+              </article>
+              <article class="insight positive">
+                <strong>文档产出完整</strong>
+                <p>已沉淀功能拆解、体验问题清单和正式 PRD，符合产品实习常见交付物。</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head compact">
+              <h2>关键缺口</h2>
+              <span class="count warning">3</span>
+            </div>
+            <div class="insight-list">
+              <article class="insight risk">
+                <strong>缺少真实用户反馈</strong>
+                <p>建议补 3-5 位目标用户访谈，验证“投递决策”和“看板管理”是否真有需求。</p>
+              </article>
+              <article class="insight risk">
+                <strong>数据指标表达较弱</strong>
+                <p>简历项目描述中需要补充转化率、使用率、完成率等产品指标假设。</p>
+              </article>
+              <article class="insight risk">
+                <strong>Demo 需可视化</strong>
+                <p>当前有 PRD，但还需要页面 Demo 支撑面试展示，降低“只写文档”的感觉。</p>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel full-width">
+          <div class="panel-head">
+            <h2>简历修改优先级</h2>
+            <span class="hint">按对投递结果的影响排序</span>
+          </div>
+          <div class="task-table">
+            <div class="task-row header">
+              <span>优先级</span>
+              <span>修改项</span>
+              <span>建议动作</span>
+              <span>状态</span>
+            </div>
+            <div class="task-row">
+              <span class="rank p1">P1</span>
+              <span>项目经历</span>
+              <span>加入“需求洞察-PRD-原型-Demo-复盘”的完整链路描述。</span>
+              <span class="status doing">进行中</span>
+            </div>
+            <div class="task-row">
+              <span class="rank p2">P2</span>
+              <span>数据指标</span>
+              <span>补充匹配分析使用率、加入看板比例、状态更新率等指标。</span>
+              <span class="status todo">待补充</span>
+            </div>
+            <div class="task-row">
+              <span class="rank p3">P3</span>
+              <span>关键词</span>
+              <span>加入 AI 产品、用户路径、功能优先级、MVP、竞品分析等关键词。</span>
+              <span class="status todo">待补充</span>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="board" class="view" aria-labelledby="board-title">
+        <div class="board-head">
+          <div>
+            <p class="eyebrow">Internship Pipeline</p>
+            <h2 id="board-title">实习/校招投递看板</h2>
+          </div>
+          <div class="legend">
+            <span><i class="dot high-dot"></i>高优先级</span>
+            <span><i class="dot mid-dot"></i>中优先级</span>
+            <span><i class="dot low-dot"></i>低优先级</span>
+          </div>
+        </div>
+
+        <div class="kanban">
+          <section class="lane">
+            <header>
+              <h3>待分析</h3>
+              <span>2</span>
+            </header>
+            <article class="job-card mid">
+              <strong>腾讯 · 产品策划实习生</strong>
+              <p>待完成 JD 匹配分析</p>
+              <div><span>--</span><span>下一步：粘贴 JD</span></div>
+            </article>
+            <article class="job-card low">
+              <strong>快手 · 内容产品实习生</strong>
+              <p>岗位方向待确认</p>
+              <div><span>--</span><span>下一步：补充岗位要求</span></div>
+            </article>
+          </section>
+
+          <section class="lane">
+            <header>
+              <h3>建议投递</h3>
+              <span>3</span>
+            </header>
+            <article class="job-card high">
+              <strong>字节跳动 · AI 产品实习生</strong>
+              <p>匹配度 78 · 高优先级</p>
+              <div><span>24h</span><span>下一步：改项目描述</span></div>
+            </article>
+            <article class="job-card high">
+              <strong>小红书 · 社区产品实习生</strong>
+              <p>匹配度 74 · 高优先级</p>
+              <div><span>今天</span><span>下一步：补竞品分析</span></div>
+            </article>
+            <article class="job-card mid">
+              <strong>美团 · 平台产品实习生</strong>
+              <p>匹配度 66 · 中优先级</p>
+              <div><span>本周</span><span>下一步：补数据指标</span></div>
+            </article>
+          </section>
+
+          <section class="lane">
+            <header>
+              <h3>已投递</h3>
+              <span>2</span>
+            </header>
+            <article class="job-card mid">
+              <strong>阿里云 · 产品运营实习生</strong>
+              <p>已投递 5 天</p>
+              <div><span>5d</span><span>下一步：等待反馈</span></div>
+            </article>
+            <article class="job-card low">
+              <strong>B站 · 内容策略实习生</strong>
+              <p>已投递 9 天</p>
+              <div><span>9d</span><span>下一步：考虑跟进</span></div>
+            </article>
+          </section>
+
+          <section class="lane">
+            <header>
+              <h3>笔试 / 一面</h3>
+              <span>2</span>
+            </header>
+            <article class="job-card high">
+              <strong>网易 · 游戏社区产品实习生</strong>
+              <p>一面准备中</p>
+              <div><span>明天</span><span>下一步：准备项目复盘</span></div>
+            </article>
+            <article class="job-card mid">
+              <strong>百度 · AI 产品助理</strong>
+              <p>笔试待完成</p>
+              <div><span>2d</span><span>下一步：整理题型</span></div>
+            </article>
+          </section>
+
+          <section class="lane">
+            <header>
+              <h3>结果归档</h3>
+              <span>2</span>
+            </header>
+            <article class="job-card high">
+              <strong>携程 · 用户产品实习生</strong>
+              <p>HR 面通过</p>
+              <div><span>Offer</span><span>下一步：确认到岗时间</span></div>
+            </article>
+            <article class="job-card low">
+              <strong>某厂 · 商业产品实习生</strong>
+              <p>流程结束</p>
+              <div><span>拒绝</span><span>下一步：记录失败原因</span></div>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section id="brief" class="view" aria-labelledby="brief-title">
+        <section class="panel full-width">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Product Rationale</p>
+              <h2 id="brief-title">改版说明</h2>
+            </div>
+          </div>
+          <div class="brief-grid">
+            <article>
+              <span>01</span>
+              <h3>为什么改 AI 匹配结果</h3>
+              <p>原产品能给出分析，但用户真正需要的是投递决策。本改版将分数、优势、缺口和修改建议组织成可执行的决策卡片。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>为什么改投递看板</h3>
+              <p>实习/校招流程节点比普通求职更细，看板能帮助用户快速判断当前阶段和下一步动作。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>MVP 为什么只做两个页面</h3>
+              <p>这两个页面覆盖“判断是否投”和“持续跟进”两个关键动作，能最快验证改版价值，也最适合产品岗作品展示。</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
